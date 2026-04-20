@@ -65,6 +65,8 @@ export async function exportCluster(rows) {
       { id: 'keyword', title: 'Keyword' },
       { id: 'cluster', title: 'Cluster' },
       { id: 'intent', title: 'Intent' },
+      { id: 'priority', title: 'Priority' },
+      { id: 'funnel_stage', title: 'Funnel Stage' },
       { id: 'rationale', title: 'Rationale' },
     ],
   });
