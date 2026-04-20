@@ -1,0 +1,21 @@
+{
+  "name": "cuebo-kw",
+  "version": "1.0.0",
+  "description": "Keyword research CLI — expand, SERP analysis, gap analysis, AI clustering",
+  "type": "module",
+  "bin": {
+    "cuebo-kw": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "ora": "^8.0.1",
+    "table": "^6.8.2"
+  }
+}
